@@ -7,6 +7,7 @@ This repository contains notebooks and supporting files for the NDL3 Deep Learni
 | Lecture | Materials | Topic |
 | --- | --- | --- |
 | 1 | [Exercise 8](exercise_8/) | Keras fundamentals |
+| 2 | [Exercise 9](exercise_9/) | Fashion-MNIST classification and hyperparameter search |
 
 ## Getting started
 
@@ -15,6 +16,12 @@ This repository contains notebooks and supporting files for the NDL3 Deep Learni
 3. Explore [activation functions](exercise_8/activation_functions.ipynb) and [other layer types](exercise_8/other_layers.ipynb).
 
 The first exercise covers activation functions, dropout, batch normalization, skip connections, and the Keras Functional API.
+
+## Lecture 2
+
+Open the [Fashion-MNIST exercise](exercise_9/mnist_fashion_fcnn_simple.ipynb). Keras downloads Fashion-MNIST on first run. The random search uses 20 trials with a budget of 20 epochs per trial.
+
+For TensorBoard, run the exercise with `exercise_9` as the working directory. Then run `uv run tensorboard --logdir exercise_9/logs --port 6006` from the repository root and open [localhost:6006](http://localhost:6006).
 
 ## TensorBoard
 
